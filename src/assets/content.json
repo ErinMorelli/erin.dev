@@ -1,74 +1,51 @@
 {
   "about": {
     "content": [
-      "I'm a Senior Software Engineer based in Boston, MA, with 15+ years of experience, and a BS and MS from <a href=\"https://www.rpi.edu/\" target=\"_blank\" rel=\"external nofollow noreferrer\" aria-label=\"Rensselaer Polytechnic Institute\">Rensselaer Polytechnic Institute</a>. I'm happiest working on the front end, but I like understanding the whole system behind it, and I care a lot about how things look, feel, and work for the people using them.",
-      "Before <a href=\"https://presence.com/\" target=\"_blank\" rel=\"external nofollow noreferrer\" aria-label=\"Presence\">Presence</a>, I spent almost six years at Amazon, working on the Alexa Speech and AWS DataSync teams. Today I'm the tech lead for a small engineering team at Presence, where we build software for delivering telehealth therapy to kids.",
+      "I'm a Senior Software Engineer in Boston with 15+ years of experience and a master's in Human-Computer Interaction from <a href=\"https://www.rpi.edu/\" target=\"_blank\" rel=\"external nofollow noreferrer\" aria-label=\"Rensselaer Polytechnic Institute\">RPI</a>. I'm happiest on the front end, working closely with design and UX, but I like understanding the whole system behind it. I care a lot about how things look, feel, and work for the people using them.",
+      "Today I'm a tech lead at <a href=\"https://presence.com/\" target=\"_blank\" rel=\"external nofollow noreferrer\" aria-label=\"Presence\">Presence</a>, where we build software that helps clinicians work with K-12 students online. Lately that has meant a lot of AI work, from taking a hackathon idea for AI-written progress reports all the way to production, to bringing our AI tools together into one experience across the app.",
+      "Before that, I spent almost six years at Amazon. On AWS DataSync, I built a file upload component for <a href=\"https://cloudscape.design/\" target=\"_blank\" rel=\"external nofollow noreferrer\" aria-label=\"Cloudscape\">Cloudscape</a>, Amazon's design system, that's now used by more than 200 internal packages. On Alexa, I was tech lead for the internal tool marketing teams used to keep TV ads from waking up Echo devices.",
       "Outside of work, I'm usually off adventuring with my husband and our sweet Pomeranian, <a href=\"https://leopoldpom.dog\" target=\"_blank\" rel=\"external\" aria-label=\"Leopold\">Leopold</a>. We love to travel, and when I'm home you'll probably find me tending to my plant collection, bingeing a podcast, or diving into a new hobby (most recently, crochet).",
-      "I'm not taking on freelance work right now, but feel free to reach out to connect or chat about a project."
+      "Feel free to reach out to connect or chat about a project."
     ]
   },
   "skills": {
-    "blurb": "Here's a snapshot of the tools and tech I've worked with — and I'm always up for learning something new.",
+    "blurb": "Here are the tools I reach for most these days.",
     "content": [
       {
         "title": "Certified ScrumMaster®",
         "iconName": "scrumalliance"
       },
       {
-        "title": "Python",
-        "iconName": "python"
-      },
-      {
-        "title": "PHP",
-        "iconName": "php"
-      },
-      {
-        "title": "Ruby on Rails",
-        "iconName": "rubyonrails"
-      },
-      {
         "title": "TypeScript",
         "iconName": "typescript"
       },
       {
-        "title": "Angular",
-        "iconName": "angular"
+        "title": "JavaScript",
+        "iconName": "javascript"
+      },
+      {
+        "title": "Python",
+        "iconName": "python"
       },
       {
         "title": "React",
         "iconName": "react"
       },
       {
-        "title": "MySQL",
-        "iconName": "mysql"
+        "title": "Angular",
+        "iconName": "angular"
       },
       {
-        "title": "PostgreSQL",
-        "iconName": "postgresql"
+        "title": "Node.js",
+        "iconName": "nodedotjs"
+      },
+      {
+        "title": "Electron",
+        "iconName": "electron"
       },
       {
         "title": "Sass",
         "iconName": "sass"
-      },
-      {
-        "title": "Less",
-        "iconName": "less"
-      },
-      {
-        "title": "WordPress",
-        "iconName": "wordpress"
-      },
-      {
-        "title": "Django",
-        "iconName": "django"
-      },
-      {
-        "title": "Git",
-        "iconName": "git"
-      },
-      {
-        "title": "Docker",
-        "iconName": "docker"
       },
       {
         "title": "Storybook",
@@ -77,6 +54,30 @@
       {
         "title": "Figma",
         "iconName": "figma"
+      },
+      {
+        "title": "Vitest",
+        "iconName": "vitest"
+      },
+      {
+        "title": "GitHub Actions",
+        "iconName": "githubactions"
+      },
+      {
+        "title": "Docker",
+        "iconName": "docker"
+      },
+      {
+        "title": "PostgreSQL",
+        "iconName": "postgresql"
+      },
+      {
+        "title": "MySQL",
+        "iconName": "mysql"
+      },
+      {
+        "title": "Git",
+        "iconName": "git"
       },
       {
         "title": "Jira",
@@ -93,24 +94,24 @@
     ]
   },
   "projects": {
-    "blurb": "Here are a few things I've built just for fun.",
+    "blurb": "A few things I've built for fun and kept running.",
     "content": [
       {
         "title": "Carolina Hurricanes Bingo",
         "repo": "canes-bingo",
-        "description": "Play bingo while you watch hockey",
+        "description": "Bingo cards for watching Canes games, built with React, TypeScript, Express, and MySQL",
         "link": "https://bingo.svech.net"
       },
       {
         "title": "EM Slack Tableflip",
         "repo": "em-slack-tableflip",
-        "description": "Flip some tables on Slack",
+        "description": "A Slack app for flipping tables, used by 11,000+ people since 2015",
         "link": "https://slack-tableflip.herokuapp.com/"
       },
       {
         "title": "Prudential Center Lights Today",
         "repo": "pru-lights-today",
-        "description": "Today's Prudential Center lighting event",
+        "description": "A Python scraper and GitHub Actions job that shows tonight's Prudential Center lights",
         "link": "https://prudentialcenterlights.today/"
       }
     ]
